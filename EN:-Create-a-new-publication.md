@@ -34,4 +34,10 @@ Go down to the bottom of the page and click "Upload". **Please note that the fil
 
 ## 4. Retrieve the uploaded file's public URLs
 
+The uploaded files will be available to the general public at the following URL:
 
+`https://opbo-bdpb--fallback-static-public.s3.ca-central-1.amazonaws.com/{filename}`
+
+Where `{filename}` is the name of the file you have uploaded. For example, if you have uploaded a file name `test-file_en.txt`, the file will be available at the following URL: [https://opbo-bdpb--fallback-static-public.s3.ca-central-1.amazonaws.com/test-file_en.txt](https://opbo-bdpb--fallback-static-public.s3.ca-central-1.amazonaws.com/test-file_en.txt).
+
+Always make sure the file is accessible before using it to share it with the world.
