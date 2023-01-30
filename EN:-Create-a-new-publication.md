@@ -47,7 +47,7 @@ To get started, copy and paste the following block:
   "release_date": "2025-01-01T04:00:00.000000Z",
   "updated_at": "2025-01-01T04:00:00.000000Z",
   "type": "RP",
-  "internal_id": "RP-2323-000-X,
+  "internal_id": "RP-2323-000-X",
   "title_en": "Lorem ipsum",
   "title_fr": "Lorem ipsum",
   "slug": "RP-2324-000-X--lorem-ipsum--lorem-ipsum",
